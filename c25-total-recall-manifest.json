@@ -1,0 +1,28 @@
+{
+  "repo": "FacePrintPay/c25-agent-deploy",
+  "stack": [
+    ".py(15)",
+    ".json(7)",
+    ".md(4)",
+    ".yml(4)",
+    ".html(4)"
+  ],
+  "what_it_does": "Built by https://www.blackbox.ai",
+  "file_count": 43,
+  "vercel_url": "https://blackboxai-1742376990260.vercel.app",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-agent-deploy/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-agent-deploy/ai_metaverse__README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-agent-deploy/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-agent-deploy/ai_metaverse/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-agent-deploy/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-agent-deploy/ai_metaverse/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/c25-agent-deploy/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/c25-agent-deploy/ai_metaverse/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-agent-deploy/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-agent-deploy/ai_metaverse/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/constellation25/repos/c25-agent-deploy/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/constellation25/repos/c25-agent-deploy/ai_metaverse/README.md"
+  ],
+  "synced_at": "2026-12-21T21:05:14.223732"
+}
